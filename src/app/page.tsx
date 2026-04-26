@@ -70,12 +70,12 @@ export default function Home() {
                   احجز استشارة
                 </button>
               </div>
-              <nav className="-mx-1 flex gap-3 overflow-x-auto pb-1 text-[11px] text-[#d8c09a] scrollbar-none md:hidden">
-                <a href="#" className="shrink-0 rounded-full border border-[#bc9a6a]/35 bg-black/30 px-3 py-2 transition hover:text-[#f4ddba]">الرئيسية</a>
-                <a href="#" className="shrink-0 rounded-full border border-[#bc9a6a]/35 bg-black/30 px-3 py-2 transition hover:text-[#f4ddba]">المجموعات</a>
-                <a href="#" className="shrink-0 rounded-full border border-[#bc9a6a]/35 bg-black/30 px-3 py-2 transition hover:text-[#f4ddba]">جديد</a>
-                <a href="#" className="shrink-0 rounded-full border border-[#bc9a6a]/35 bg-black/30 px-3 py-2 transition hover:text-[#f4ddba]">العلامات</a>
-                <a href="#" className="shrink-0 rounded-full border border-[#bc9a6a]/35 bg-black/30 px-3 py-2 transition hover:text-[#f4ddba]">الخدمات</a>
+              <nav className="-mx-1 flex flex-wrap gap-2 pb-1 text-[10px] text-[#d8c09a] md:hidden">
+                <a href="#" className="rounded-full border border-[#bc9a6a]/35 bg-black/30 px-2.5 py-1.5 transition hover:text-[#f4ddba]">الرئيسية</a>
+                <a href="#" className="rounded-full border border-[#bc9a6a]/35 bg-black/30 px-2.5 py-1.5 transition hover:text-[#f4ddba]">المجموعات</a>
+                <a href="#" className="rounded-full border border-[#bc9a6a]/35 bg-black/30 px-2.5 py-1.5 transition hover:text-[#f4ddba]">جديد</a>
+                <a href="#" className="rounded-full border border-[#bc9a6a]/35 bg-black/30 px-2.5 py-1.5 transition hover:text-[#f4ddba]">العلامات</a>
+                <a href="#" className="rounded-full border border-[#bc9a6a]/35 bg-black/30 px-2.5 py-1.5 transition hover:text-[#f4ddba]">الخدمات</a>
               </nav>
               <nav className="hidden items-center justify-between rounded-2xl border border-[#bc9a6a]/35 bg-black/30 px-6 py-3 text-sm text-[#d8c09a] md:flex">
                 <a href="#" className="transition hover:text-[#f4ddba]">الرئيسية</a>
@@ -87,15 +87,10 @@ export default function Home() {
             </header>
             <div className="grid items-stretch gap-5 sm:gap-8">
               <div className="max-w-3xl space-y-4 sm:space-y-6">
-                <p className="text-[10px] tracking-[0.22em] text-[#cfb181] sm:text-xs sm:tracking-[0.28em]">SWISS WATCH BOUTIQUE</p>
-                <h1 className="text-2xl leading-[1.2] font-semibold text-[#f9f3e7] sm:text-4xl sm:leading-tight md:text-6xl">
-                  ساعات سويسرية فاخرة
-                  <br />
-                  بتصميم عالمي وتجربة راقية
-                </h1>
+                <p className="text-[10px] tracking-[0.22em] text-[#cfb181] sm:text-xs sm:tracking-[0.28em]">MONDIA WATCHES</p>
+                <h1 className="text-2xl leading-[1.2] font-semibold text-[#f9f3e7] sm:text-4xl sm:leading-tight md:text-6xl">ساعات mondia</h1>
                 <p className="max-w-2xl text-xs leading-6 text-[#d8c9ae] sm:text-base sm:leading-7 md:text-lg">
-                  استلهمنا تجربة التصفح من أبرز دور الساعات العالمية: صور قوية، توزيع
-                  نظيف، ومسار شراء واضح يضع الساعة في مركز الاهتمام.
+                  تشكيلة ساعات عالمية بتجربة تصفح سريعة وواضحة.
                 </p>
                 <div className="flex flex-wrap gap-2 sm:gap-4">
                   <button className="rounded-full bg-[#cfb181] px-4 py-2 text-[11px] font-medium text-[#15120f] transition hover:bg-[#e5c792] sm:px-7 sm:py-3 sm:text-sm">
@@ -112,7 +107,7 @@ export default function Home() {
 
         <section className="space-y-5 sm:space-y-6">
           <div className="flex items-end justify-between gap-3">
-            <h3 className="text-xl font-semibold text-[#f8f1e5] sm:text-3xl md:text-4xl">البراندات المتوفرة</h3>
+            <h3 className="text-xl font-semibold text-[#f8f1e5] sm:text-3xl md:text-4xl">البراندات العالمية</h3>
             <button
               type="button"
               onClick={() => setShowAllBrands((prev) => !prev)}
@@ -169,7 +164,6 @@ export default function Home() {
                 </Link>
                 <h4 className="text-xs font-semibold text-[#f8f0e0] sm:text-xl">{watch.name}</h4>
                 <p className="mt-1 text-[10px] text-[#ccb189] sm:mt-2 sm:text-sm">{watch.brand}</p>
-                <p className="mt-1 text-[10px] text-[#9f8b6d]">{watch.reference}</p>
                 <div className="mt-3 border-t border-[#ae9062]/20 pt-3 sm:mt-6 sm:flex sm:items-center sm:justify-between sm:pt-4">
                   <span className="text-[11px] font-medium text-[#f1d7ad] sm:text-lg">{watch.price}</span>
                   <button className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#c5a272]/60 px-2 py-1 text-[10px] text-[#f3dec0] transition hover:bg-[#c5a272] hover:text-[#17130f] sm:mt-0 sm:w-auto sm:px-4 sm:py-1.5 sm:text-xs">

@@ -19,7 +19,7 @@ const notoKufiArabic = Noto_Kufi_Arabic({
 });
 
 export const metadata: Metadata = {
-  title: "mondia | متجر ساعات راقي",
+  title: "mondia | ساعات mondia",
   description: "متجر mondia للساعات الفاخرة بتصميم راق وتجربة تسوق احترافية",
 };
 
